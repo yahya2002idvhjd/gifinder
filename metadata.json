@@ -1,0 +1,6 @@
+{
+  "name": "GIF Identifier",
+  "description": "An AI-powered tool that identifies Instagram GIFs, stickers, memes, and reaction images from screenshots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
